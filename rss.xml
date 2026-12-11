@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+    <channel>
+        <title>はてなブログ企業技術ブログTrending</title>
+        <link>https://github.com/otariidae/hatena-blog-dev-trending-feed</link>
+        <description>はてなブログの企業技術ブログ（https://hatena.blog/dev）のTrendingの非公式フィード</description>
+        <lastBuildDate>Fri, 11 Dec 2026 20:18:39 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>ja</language>
+        <item>
+            <title><![CDATA[急増する bot に、AWS WAF でどう向き合ったか]]></title>
+            <link>https://tech.uzabase.com/entry/2026/12/10/134619</link>
+            <guid>https://tech.uzabase.com/entry/2026/12/10/134619</guid>
+            <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/71f1ecd2fb9974cf67ef2c9857298cbaab2c185b/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fe%2Feeeb%2F20261209%2F20261209121216.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[AIで作ったモックによって、みんなで「ユーザーにとってより良いものは何か」を試行錯誤できるようになった話]]></title>
+            <link>https://tech.speee.jp/entry/ai-mock-better-product</link>
+            <guid>https://tech.speee.jp/entry/ai-mock-better-product</guid>
+            <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Terraform共通モジュールをバージョン管理できるようにして、みんなで育てられるようにした話]]></title>
+            <link>https://tech.andpad.co.jp/entry/2026/12/10/100000</link>
+            <guid>https://tech.andpad.co.jp/entry/2026/12/10/100000</guid>
+            <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/08ef977ee1222a3e9d34daec08ee690259676e16/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fo%2Foct88%2F20261204%2F20261204142304.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[ドメイン知識は、どこまで AI に任せられるか——輸血機能をソフトウェアファクトリーでつくって確かめたこと]]></title>
+            <link>https://dev.henry.jp/entry/2026/12/10/094420</link>
+            <guid>https://dev.henry.jp/entry/2026/12/10/094420</guid>
+            <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/f135c5acb00f57b3b81aead99a4de7a0536bb6fc/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fhenry-app%2F20261210%2F20261210094430.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[AI時代に最適な開発チームの作り方を振り返る]]></title>
+            <link>https://tech.xmile.co.jp/entry/2026/12/10/AI%E6%99%82%E4%BB%A3%E3%81%AB%E6%9C%80%E9%81%A9%E3%81%AA%E9%96%8B%E7%99%BA%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8B</link>
+            <guid>https://tech.xmile.co.jp/entry/2026/12/10/AI%E6%99%82%E4%BB%A3%E3%81%AB%E6%9C%80%E9%81%A9%E3%81%AA%E9%96%8B%E7%99%BA%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8B</guid>
+            <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/de5513d264f435a7b91ea81127b88ec057284422/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fx%2Fxmile-developers%2F20261207%2F20261207095157.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[スキル化したテストフローを開発チームに移譲し、QAとして次なるチャレンジを始めた話]]></title>
+            <link>https://nealle-dev.hatenablog.com/entry/2026/12/10/090000</link>
+            <guid>https://nealle-dev.hatenablog.com/entry/2026/12/10/090000</guid>
+            <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/1b98a5c4a1a46a4ff6fd91f362f5a9faa2a33d35/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fy%2Fyusuke_sekii%2F20261209%2F20261209175909.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[中国で8億件超の身分証番号が流出していたので、国家が運用する「身分証番号を渡さない認証」を調べてみた]]></title>
+            <link>https://akerun.hateblo.jp/entry/2026/12/10/080000</link>
+            <guid>https://akerun.hateblo.jp/entry/2026/12/10/080000</guid>
+            <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Webの設定画面は3-wayマージで保存しよう]]></title>
+            <link>https://www.m3tech.blog/entry/3way-merge-on-save</link>
+            <guid>https://www.m3tech.blog/entry/3way-merge-on-save</guid>
+            <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[AI自動化の「成功事例」はなぜ失敗だったのか。業務をAIに置き換える前に、立ち止まって考えた話]]></title>
+            <link>https://tech.speee.jp/entry/think-before-you-automate%3A</link>
+            <guid>https://tech.speee.jp/entry/think-before-you-automate%3A</guid>
+            <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[RubyGems/Bundler 4.1 で追加されたサプライチェーン攻撃への対策]]></title>
+            <link>https://tech.andpad.co.jp/entry/2026/12/09/113000</link>
+            <guid>https://tech.andpad.co.jp/entry/2026/12/09/113000</guid>
+            <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/1276cc5d2f3b589a26362466d95a30e2bcb86ce5/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsezemi%2F20261209%2F20261209110004.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[デザインシステムの約110のコンポーネントの刷新を、Claude Code のスキルで進めた話]]></title>
+            <link>https://developers.freee.co.jp/entry/design-system-claude-code-skills</link>
+            <guid>https://developers.freee.co.jp/entry/design-system-claude-code-skills</guid>
+            <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[製品マニュアルの書き方をAIに教えたら、読みやすい文章を書くようになった話]]></title>
+            <link>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9</link>
+            <guid>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9</guid>
+            <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[Software Factory で実装量は爆増した。で、顧客の何が良くなった？]]></title>
+            <link>https://engineers.ntt.com/entry/advent20261209-software-factory/entry</link>
+            <guid>https://engineers.ntt.com/entry/advent20261209-software-factory/entry</guid>
+            <pubDate>Tue, 08 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/ccfeb70022181e35f56b630b7c9e619f7be64be2/height=144;version=1;width=224/https%3A%2F%2Fcdn.blog.st-hatena.com%2Ffiles%2F26006613764871753%2F14729835035351809918" length="0" type="image/com%2Ffiles%2F26006613764871753%2F14729835035351809918"/>
+        </item>
+        <item>
+            <title><![CDATA[マルチテナント SaaS を守る PostgreSQL RLS の落とし穴と対策]]></title>
+            <link>https://tech.stmn.co.jp/entry/2026/12/08/134158</link>
+            <guid>https://tech.stmn.co.jp/entry/2026/12/08/134158</guid>
+            <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/c1827db61f5c89fcec145270145fa19004bb8141/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2FO%2FOShin%2F20261030%2F20261030000623.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[【注意喚起】HashiCorp の CI 侵害（HCSEC-2026-64）について、Terraform 利用者がいま止めておくべきこと（2026/12/09 更新）]]></title>
+            <link>https://blog.serverworks.co.jp/2026/12/08/115412</link>
+            <guid>https://blog.serverworks.co.jp/2026/12/08/115412</guid>
+            <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[JTC の エンジニアリングマネージャーは AI 時代を生き抜くことができるのか]]></title>
+            <link>https://engineers.ntt.com/entry/202612-adventcalender-day8/entry</link>
+            <guid>https://engineers.ntt.com/entry/202612-adventcalender-day8/entry</guid>
+            <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/0ca7dbc9c174a1154a7de07f671c965d2e50ea81/height=144;version=1;width=224/https%3A%2F%2Fcdn.blog.st-hatena.com%2Ffiles%2F26006613764871753%2F14729835035351809597" length="0" type="image/com%2Ffiles%2F26006613764871753%2F14729835035351809597"/>
+        </item>
+        <item>
+            <title><![CDATA[「AIの成果物に責任を持つ」。それって具体的に何をすること？]]></title>
+            <link>https://tech-blog.monotaro.com/entry/2026/12/08/090000</link>
+            <guid>https://tech-blog.monotaro.com/entry/2026/12/08/090000</guid>
+            <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/3ef27d1c82310971814572fab7b95d3ed90ee3c4/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fm%2Fmonotaro-tech-blog%2F20261207%2F20261207141017.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針]]></title>
+            <link>https://blog.flatt.tech/entry/hashicorp_repo_compromise</link>
+            <guid>https://blog.flatt.tech/entry/hashicorp_repo_compromise</guid>
+            <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/d3cd9d3f4f6d9b69c1ff030d556300034ee82a55/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ff%2Fflattsecurity%2F20261208%2F20261208023402.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[作業を外注するのをやめて、AI に「作りたい状態」を渡そう]]></title>
+            <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261208</link>
+            <guid>https://tech-blog.tabelog.com/entry/advent-calendar-20261208</guid>
+            <pubDate>Mon, 07 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/ac013942705209f3d590a8bac69066b42f3a574d/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftabelog_tech_blog%2F20261202%2F20261202140708.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[GitHub Copilotでコードレビューを自動化して分かった「AIに任せる前にやるべきこと」]]></title>
+            <link>https://techtekt.persol-career.co.jp/entry/tech/261207_01</link>
+            <guid>https://techtekt.persol-career.co.jp/entry/tech/261207_01</guid>
+            <pubDate>Sun, 06 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/61cc88aa59b8a7edd26051c550fc64c58e82ffe0/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fp%2Fpcads_media%2F20261126%2F20261126160754.jpg" length="0" type="image/jpg"/>
+        </item>
+    </channel>
+</rss>

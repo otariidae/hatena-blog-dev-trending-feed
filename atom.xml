@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://github.com/otariidae/hatena-blog-dev-trending-feed</id>
+    <title>はてなブログ企業技術ブログTrending</title>
+    <updated>2026-12-11T20:18:39.896Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://github.com/otariidae/hatena-blog-dev-trending-feed"/>
+    <subtitle>はてなブログの企業技術ブログ（https://hatena.blog/dev）のTrendingの非公式フィード</subtitle>
+    <entry>
+        <title type="html"><![CDATA[急増する bot に、AWS WAF でどう向き合ったか]]></title>
+        <id>https://tech.uzabase.com/entry/2026/12/10/134619</id>
+        <link href="https://tech.uzabase.com/entry/2026/12/10/134619"/>
+        <updated>2026-12-09T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社ユーザベース</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIで作ったモックによって、みんなで「ユーザーにとってより良いものは何か」を試行錯誤できるようになった話]]></title>
+        <id>https://tech.speee.jp/entry/ai-mock-better-product</id>
+        <link href="https://tech.speee.jp/entry/ai-mock-better-product"/>
+        <updated>2026-12-09T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社Speee</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Terraform共通モジュールをバージョン管理できるようにして、みんなで育てられるようにした話]]></title>
+        <id>https://tech.andpad.co.jp/entry/2026/12/10/100000</id>
+        <link href="https://tech.andpad.co.jp/entry/2026/12/10/100000"/>
+        <updated>2026-12-09T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社アンドパッド</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ドメイン知識は、どこまで AI に任せられるか——輸血機能をソフトウェアファクトリーでつくって確かめたこと]]></title>
+        <id>https://dev.henry.jp/entry/2026/12/10/094420</id>
+        <link href="https://dev.henry.jp/entry/2026/12/10/094420"/>
+        <updated>2026-12-09T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社ヘンリー</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI時代に最適な開発チームの作り方を振り返る]]></title>
+        <id>https://tech.xmile.co.jp/entry/2026/12/10/AI%E6%99%82%E4%BB%A3%E3%81%AB%E6%9C%80%E9%81%A9%E3%81%AA%E9%96%8B%E7%99%BA%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8B</id>
+        <link href="https://tech.xmile.co.jp/entry/2026/12/10/AI%E6%99%82%E4%BB%A3%E3%81%AB%E6%9C%80%E9%81%A9%E3%81%AA%E9%96%8B%E7%99%BA%E3%83%81%E3%83%BC%E3%83%A0%E3%81%AE%E4%BD%9C%E3%82%8A%E6%96%B9%E3%82%92%E6%8C%AF%E3%82%8A%E8%BF%94%E3%82%8B"/>
+        <updated>2026-12-09T15:00:00.000Z</updated>
+        <author>
+            <name>XMile株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[スキル化したテストフローを開発チームに移譲し、QAとして次なるチャレンジを始めた話]]></title>
+        <id>https://nealle-dev.hatenablog.com/entry/2026/12/10/090000</id>
+        <link href="https://nealle-dev.hatenablog.com/entry/2026/12/10/090000"/>
+        <updated>2026-12-09T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社ニーリー</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[中国で8億件超の身分証番号が流出していたので、国家が運用する「身分証番号を渡さない認証」を調べてみた]]></title>
+        <id>https://akerun.hateblo.jp/entry/2026/12/10/080000</id>
+        <link href="https://akerun.hateblo.jp/entry/2026/12/10/080000"/>
+        <updated>2026-12-09T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社フォトシンス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Webの設定画面は3-wayマージで保存しよう]]></title>
+        <id>https://www.m3tech.blog/entry/3way-merge-on-save</id>
+        <link href="https://www.m3tech.blog/entry/3way-merge-on-save"/>
+        <updated>2026-12-09T15:00:00.000Z</updated>
+        <author>
+            <name>エムスリー株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI自動化の「成功事例」はなぜ失敗だったのか。業務をAIに置き換える前に、立ち止まって考えた話]]></title>
+        <id>https://tech.speee.jp/entry/think-before-you-automate%3A</id>
+        <link href="https://tech.speee.jp/entry/think-before-you-automate%3A"/>
+        <updated>2026-12-08T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社Speee</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[RubyGems/Bundler 4.1 で追加されたサプライチェーン攻撃への対策]]></title>
+        <id>https://tech.andpad.co.jp/entry/2026/12/09/113000</id>
+        <link href="https://tech.andpad.co.jp/entry/2026/12/09/113000"/>
+        <updated>2026-12-08T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社アンドパッド</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[デザインシステムの約110のコンポーネントの刷新を、Claude Code のスキルで進めた話]]></title>
+        <id>https://developers.freee.co.jp/entry/design-system-claude-code-skills</id>
+        <link href="https://developers.freee.co.jp/entry/design-system-claude-code-skills"/>
+        <updated>2026-12-08T15:00:00.000Z</updated>
+        <author>
+            <name>freee株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[製品マニュアルの書き方をAIに教えたら、読みやすい文章を書くようになった話]]></title>
+        <id>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9</id>
+        <link href="https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day9"/>
+        <updated>2026-12-08T15:00:00.000Z</updated>
+        <author>
+            <name>freee株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Software Factory で実装量は爆増した。で、顧客の何が良くなった？]]></title>
+        <id>https://engineers.ntt.com/entry/advent20261209-software-factory/entry</id>
+        <link href="https://engineers.ntt.com/entry/advent20261209-software-factory/entry"/>
+        <updated>2026-12-08T15:00:00.000Z</updated>
+        <author>
+            <name>エヌ・ティ・ティ・コミュニケーションズ株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[マルチテナント SaaS を守る PostgreSQL RLS の落とし穴と対策]]></title>
+        <id>https://tech.stmn.co.jp/entry/2026/12/08/134158</id>
+        <link href="https://tech.stmn.co.jp/entry/2026/12/08/134158"/>
+        <updated>2026-12-07T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社スタメン</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【注意喚起】HashiCorp の CI 侵害（HCSEC-2026-64）について、Terraform 利用者がいま止めておくべきこと（2026/12/09 更新）]]></title>
+        <id>https://blog.serverworks.co.jp/2026/12/08/115412</id>
+        <link href="https://blog.serverworks.co.jp/2026/12/08/115412"/>
+        <updated>2026-12-07T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社サーバーワークス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JTC の エンジニアリングマネージャーは AI 時代を生き抜くことができるのか]]></title>
+        <id>https://engineers.ntt.com/entry/202612-adventcalender-day8/entry</id>
+        <link href="https://engineers.ntt.com/entry/202612-adventcalender-day8/entry"/>
+        <updated>2026-12-07T15:00:00.000Z</updated>
+        <author>
+            <name>エヌ・ティ・ティ・コミュニケーションズ株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「AIの成果物に責任を持つ」。それって具体的に何をすること？]]></title>
+        <id>https://tech-blog.monotaro.com/entry/2026/12/08/090000</id>
+        <link href="https://tech-blog.monotaro.com/entry/2026/12/08/090000"/>
+        <updated>2026-12-07T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社MonotaRO</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HashiCorp GitHub リポジトリ群へのソフトウェアサプライチェーン攻撃の概要と対応指針]]></title>
+        <id>https://blog.flatt.tech/entry/hashicorp_repo_compromise</id>
+        <link href="https://blog.flatt.tech/entry/hashicorp_repo_compromise"/>
+        <updated>2026-12-07T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社Flatt Security</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[作業を外注するのをやめて、AI に「作りたい状態」を渡そう]]></title>
+        <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261208</id>
+        <link href="https://tech-blog.tabelog.com/entry/advent-calendar-20261208"/>
+        <updated>2026-12-07T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社カカクコム</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GitHub Copilotでコードレビューを自動化して分かった「AIに任せる前にやるべきこと」]]></title>
+        <id>https://techtekt.persol-career.co.jp/entry/tech/261207_01</id>
+        <link href="https://techtekt.persol-career.co.jp/entry/tech/261207_01"/>
+        <updated>2026-12-06T15:00:00.000Z</updated>
+        <author>
+            <name>パーソルキャリア株式会社</name>
+        </author>
+    </entry>
+</feed>

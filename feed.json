@@ -1,0 +1,205 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "はてなブログ企業技術ブログTrending",
+    "home_page_url": "https://github.com/otariidae/hatena-blog-dev-trending-feed",
+    "description": "はてなブログの企業技術ブログ（https://hatena.blog/dev）のTrendingの非公式フィード",
+    "items": [
+        {
+            "id": "https://tech.kickflow.co.jp/entry/2026/12/17/150256",
+            "url": "https://tech.kickflow.co.jp/entry/2026/12/17/150256",
+            "title": "朝起きたら、Claude Code が改善 PR を作っている生活を半年続けてみた",
+            "image": "https://cdn.image.st-hatena.com/image/scale/b1f5a873eeef5ac1b4ba4d82950e52f60f6b1312/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkickflow%2F20261216%2F20261216193309.png",
+            "date_modified": "2026-12-17T15:00:00.000Z",
+            "author": {
+                "name": "株式会社kickflow"
+            }
+        },
+        {
+            "id": "https://tech.iimon.co.jp/entry/2026/12/17",
+            "url": "https://tech.iimon.co.jp/entry/2026/12/17",
+            "title": "Djangoのbulk_updateで大量データを更新すると何が起きるのか！？",
+            "image": "https://cdn.image.st-hatena.com/image/scale/0b47779177f2a6f408bbd4ef90a4255fc4e52fe7/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fh%2Fheaven2023%2F20261214%2F20261214120756.png",
+            "date_modified": "2026-12-16T15:00:00.000Z",
+            "author": {
+                "name": "株式会社ｉｉｍｏｎ"
+            }
+        },
+        {
+            "id": "https://developers.gnavi.co.jp/entry/lambda-step-functions/",
+            "url": "https://developers.gnavi.co.jp/entry/lambda-step-functions/",
+            "title": "Lambda単体構成からの脱却 ～Step Functionsで作るSaaS連携システムと並列処理～",
+            "image": "https://cdn.image.st-hatena.com/image/scale/4364751950d4f79ba4664f31febf749cc8aa1c17/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgnavi_developers%2F20261208%2F20261208174240.png",
+            "date_modified": "2026-12-16T15:00:00.000Z",
+            "author": {
+                "name": "株式会社ぐるなび"
+            }
+        },
+        {
+            "id": "https://tech.speee.jp/entry/mac-heat-lima-bug",
+            "url": "https://tech.speee.jp/entry/mac-heat-lima-bug",
+            "title": "Mac が熱い原因を調べていたら OSS のバグにたどり着いた話",
+            "date_modified": "2026-12-16T15:00:00.000Z",
+            "author": {
+                "name": "株式会社Speee"
+            }
+        },
+        {
+            "id": "https://blog.nnn.dev/entry/jsconf-jp-2026",
+            "url": "https://blog.nnn.dev/entry/jsconf-jp-2026",
+            "title": "JSConf JP 2026 にスポンサーとして参加しました！",
+            "image": "https://cdn.image.st-hatena.com/image/scale/ce5923a2099c64e4565b68ad49a8ac9230ac7d3d/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftakosudeath%2F20261214%2F20261214174955.png",
+            "date_modified": "2026-12-16T15:00:00.000Z",
+            "author": {
+                "name": "株式会社ドワンゴ"
+            }
+        },
+        {
+            "id": "https://tech.andpad.co.jp/entry/2026/12/17/100000",
+            "url": "https://tech.andpad.co.jp/entry/2026/12/17/100000",
+            "title": "全社セキュリティ組織の設計と配置について",
+            "image": "https://cdn.image.st-hatena.com/image/scale/bdc6b43bea7945a6b0a78c46e556596e397aeea0/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsezemi%2F20261216%2F20261216180935.jpg",
+            "date_modified": "2026-12-16T15:00:00.000Z",
+            "author": {
+                "name": "株式会社アンドパッド"
+            }
+        },
+        {
+            "id": "https://blog.flatt.tech/entry/redis_cicd_attacked",
+            "url": "https://blog.flatt.tech/entry/redis_cicd_attacked",
+            "title": "Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針",
+            "image": "https://cdn.image.st-hatena.com/image/scale/459745bbc9a40eab26384d4364d66d362ae7cfa1/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ff%2Fflattsecurity%2F20261216%2F20261216182812.png",
+            "date_modified": "2026-12-16T15:00:00.000Z",
+            "author": {
+                "name": "株式会社Flatt Security"
+            }
+        },
+        {
+            "id": "https://techblog.ap-com.co.jp/entry/2026/12/16/214832",
+            "url": "https://techblog.ap-com.co.jp/entry/2026/12/16/214832",
+            "title": "【TAC】ARTEXでPaloaltoのCVEの再現検証をしてみた",
+            "image": "https://cdn.image.st-hatena.com/image/scale/e6a600da9ab21b44b737ef573cbbff3f82fb9acc/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fk_miyauchi_rammus%2F20261216%2F20261216193901.png",
+            "date_modified": "2026-12-16T15:00:00.000Z",
+            "author": {
+                "name": "株式会社エーピーコミュニケーションズ"
+            }
+        },
+        {
+            "id": "https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/",
+            "url": "https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/",
+            "title": "職種の境界が溶けたあと、エンジニアは何を軸に戦うか",
+            "image": "https://cdn.image.st-hatena.com/image/scale/c842678d25a15d41479354bb2421f8e055427de4/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgnavi_developers%2F20261214%2F20261214154119.png",
+            "date_modified": "2026-12-16T15:00:00.000Z",
+            "author": {
+                "name": "株式会社ぐるなび"
+            }
+        },
+        {
+            "id": "https://engineers.ntt.com/entry/202612-chisaka/entry",
+            "url": "https://engineers.ntt.com/entry/202612-chisaka/entry",
+            "title": "ファシリテーターとして「自分が進めなきゃ」をやめたら、次のアクションが決まるようになった",
+            "image": "https://cdn.image.st-hatena.com/image/scale/eddd82563547399258d9ea8b20bb89a2be0a72c1/height=144;version=1;width=224/https%3A%2F%2Fcdn.blog.st-hatena.com%2Ffiles%2F26006613764871753%2F14729835035355736734",
+            "date_modified": "2026-12-15T15:00:00.000Z",
+            "author": {
+                "name": "エヌ・ティ・ティ・コミュニケーションズ株式会社"
+            }
+        },
+        {
+            "id": "https://tech.speee.jp/entry/engineer-in-marketing-field",
+            "url": "https://tech.speee.jp/entry/engineer-in-marketing-field",
+            "title": "エンジニアがマーケティング領域に深く入り込んで気づいた、本当の課題",
+            "date_modified": "2026-12-15T15:00:00.000Z",
+            "author": {
+                "name": "株式会社Speee"
+            }
+        },
+        {
+            "id": "https://blog.nnn.dev/entry/2026/12/16/110000",
+            "url": "https://blog.nnn.dev/entry/2026/12/16/110000",
+            "title": "デザインシステムをそのまま実装で使う、Panda CSSの生かし方",
+            "image": "https://cdn.image.st-hatena.com/image/scale/713a2fa85aa2fd65e355ea1a5968258e604cbfc3/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fk8ome%2F20261215%2F20261215121833.png",
+            "date_modified": "2026-12-15T15:00:00.000Z",
+            "author": {
+                "name": "株式会社ドワンゴ"
+            }
+        },
+        {
+            "id": "https://tech.iimon.co.jp/entry/2026/12/16",
+            "url": "https://tech.iimon.co.jp/entry/2026/12/16",
+            "title": "AIでも間違える？？SELECTとUPDATEの実行計画の違い",
+            "image": "https://cdn.image.st-hatena.com/image/scale/6937a401358263dd74f2deb7af728da37d7d854f/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsaito7777%2F20261214%2F20261214110507.png",
+            "date_modified": "2026-12-15T15:00:00.000Z",
+            "author": {
+                "name": "株式会社ｉｉｍｏｎ"
+            }
+        },
+        {
+            "id": "https://tech.andpad.co.jp/entry/2026/12/16/100000",
+            "url": "https://tech.andpad.co.jp/entry/2026/12/16/100000",
+            "title": "GitHub Actions workflow lockfile を全リポジトリへ一括導入し、Require lockfile ポリシーの適用を進めて見えたこと",
+            "image": "https://cdn.image.st-hatena.com/image/scale/4fc365ce94dbdcb0e012e84eddf84bc79ef6281e/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsezemi%2F20261215%2F20261215150625.jpg",
+            "date_modified": "2026-12-15T15:00:00.000Z",
+            "author": {
+                "name": "株式会社アンドパッド"
+            }
+        },
+        {
+            "id": "https://engineers.ntt-west.co.jp/entry/2026/12/16/093000",
+            "url": "https://engineers.ntt-west.co.jp/entry/2026/12/16/093000",
+            "title": "Amazon Bedrock AgentCoreを活用したAI駆動ビジネス営業",
+            "image": "https://cdn.image.st-hatena.com/image/scale/83d865fbd8d36430230c49ef634c350348f029f3/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fy%2Fyoshidayasutaka%2F20261115%2F20261115140258.png",
+            "date_modified": "2026-12-15T15:00:00.000Z",
+            "author": {
+                "name": "NTT西日本株式会社"
+            }
+        },
+        {
+            "id": "https://tech-blog.tabelog.com/entry/advent-calendar-20261216",
+            "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261216",
+            "title": "阿頼耶識MCPで君のAIに「存在しない記憶」を叩き込め！",
+            "image": "https://cdn.image.st-hatena.com/image/scale/35b6e87001a4cfcf352646af8ae926f28bfe0143/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftabelog_tech_blog%2F20261215%2F20261215104233.png",
+            "date_modified": "2026-12-15T15:00:00.000Z",
+            "author": {
+                "name": "株式会社カカクコム"
+            }
+        },
+        {
+            "id": "https://tech.speee.jp/entry/rethink-the-question",
+            "url": "https://tech.speee.jp/entry/rethink-the-question",
+            "title": "答えより、問いを作る。AI に解を求めるほど、要件が膨らんでいくと気がついた話",
+            "date_modified": "2026-12-14T15:00:00.000Z",
+            "author": {
+                "name": "株式会社Speee"
+            }
+        },
+        {
+            "id": "https://tech.iimon.co.jp/entry/2026/12/15",
+            "url": "https://tech.iimon.co.jp/entry/2026/12/15",
+            "title": "AI時代のコードレビューで大切にしたいこと",
+            "image": "https://cdn.image.st-hatena.com/image/scale/07f1092cace1b5997f1ab9da0ca884ad6a761b67/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fb%2Fbannri_3333%2F20261211%2F20261211130843.png",
+            "date_modified": "2026-12-14T15:00:00.000Z",
+            "author": {
+                "name": "株式会社ｉｉｍｏｎ"
+            }
+        },
+        {
+            "id": "https://engineers.ntt-west.co.jp/entry/2026/12/15/093000",
+            "url": "https://engineers.ntt-west.co.jp/entry/2026/12/15/093000",
+            "title": "Distrolessは侵入後の攻撃をどこまで防げるか ― AWS Fargateでの検証",
+            "image": "https://cdn.image.st-hatena.com/image/scale/fc1423bf3b356ceec2371799df5fd33b62fb25d2/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftakumi142857%2F20261121%2F20261121154012.png",
+            "date_modified": "2026-12-14T15:00:00.000Z",
+            "author": {
+                "name": "NTT西日本株式会社"
+            }
+        },
+        {
+            "id": "https://developers.freee.co.jp/entry/from-protecting-to-stretching-team",
+            "url": "https://developers.freee.co.jp/entry/from-protecting-to-stretching-team",
+            "title": "「チームを守る」つもりが、成長の蓋をしていた 〜EM1年目で気づいた、チームをスケールさせるということ〜",
+            "image": "https://cdn.image.st-hatena.com/image/scale/b7443e21a5a636252d57d4007993b7360f338ed9/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ff%2Ffreee_osso%2F20261206%2F20261206160400.png",
+            "date_modified": "2026-12-13T15:00:00.000Z",
+            "author": {
+                "name": "freee株式会社"
+            }
+        }
+    ]
+}

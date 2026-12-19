@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://github.com/otariidae/hatena-blog-dev-trending-feed</id>
+    <title>はてなブログ企業技術ブログTrending</title>
+    <updated>2026-12-19T09:45:34.412Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://github.com/otariidae/hatena-blog-dev-trending-feed"/>
+    <subtitle>はてなブログの企業技術ブログ（https://hatena.blog/dev）のTrendingの非公式フィード</subtitle>
+    <entry>
+        <title type="html"><![CDATA[朝起きたら、Claude Code が改善 PR を作っている生活を半年続けてみた]]></title>
+        <id>https://tech.kickflow.co.jp/entry/2026/12/17/150256</id>
+        <link href="https://tech.kickflow.co.jp/entry/2026/12/17/150256"/>
+        <updated>2026-12-17T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社kickflow</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Djangoのbulk_updateで大量データを更新すると何が起きるのか！？]]></title>
+        <id>https://tech.iimon.co.jp/entry/2026/12/17</id>
+        <link href="https://tech.iimon.co.jp/entry/2026/12/17"/>
+        <updated>2026-12-16T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社ｉｉｍｏｎ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lambda単体構成からの脱却 ～Step Functionsで作るSaaS連携システムと並列処理～]]></title>
+        <id>https://developers.gnavi.co.jp/entry/lambda-step-functions/</id>
+        <link href="https://developers.gnavi.co.jp/entry/lambda-step-functions/"/>
+        <updated>2026-12-16T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社ぐるなび</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mac が熱い原因を調べていたら OSS のバグにたどり着いた話]]></title>
+        <id>https://tech.speee.jp/entry/mac-heat-lima-bug</id>
+        <link href="https://tech.speee.jp/entry/mac-heat-lima-bug"/>
+        <updated>2026-12-16T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社Speee</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JSConf JP 2026 にスポンサーとして参加しました！]]></title>
+        <id>https://blog.nnn.dev/entry/jsconf-jp-2026</id>
+        <link href="https://blog.nnn.dev/entry/jsconf-jp-2026"/>
+        <updated>2026-12-16T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社ドワンゴ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[全社セキュリティ組織の設計と配置について]]></title>
+        <id>https://tech.andpad.co.jp/entry/2026/12/17/100000</id>
+        <link href="https://tech.andpad.co.jp/entry/2026/12/17/100000"/>
+        <updated>2026-12-16T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社アンドパッド</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Redis 関連 GitHub リポジトリ群へのサプライチェーン攻撃の概要と対応指針]]></title>
+        <id>https://blog.flatt.tech/entry/redis_cicd_attacked</id>
+        <link href="https://blog.flatt.tech/entry/redis_cicd_attacked"/>
+        <updated>2026-12-16T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社Flatt Security</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[【TAC】ARTEXでPaloaltoのCVEの再現検証をしてみた]]></title>
+        <id>https://techblog.ap-com.co.jp/entry/2026/12/16/214832</id>
+        <link href="https://techblog.ap-com.co.jp/entry/2026/12/16/214832"/>
+        <updated>2026-12-16T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社エーピーコミュニケーションズ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[職種の境界が溶けたあと、エンジニアは何を軸に戦うか]]></title>
+        <id>https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/</id>
+        <link href="https://developers.gnavi.co.jp/entry/engineer-axis-after-ai/"/>
+        <updated>2026-12-16T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社ぐるなび</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ファシリテーターとして「自分が進めなきゃ」をやめたら、次のアクションが決まるようになった]]></title>
+        <id>https://engineers.ntt.com/entry/202612-chisaka/entry</id>
+        <link href="https://engineers.ntt.com/entry/202612-chisaka/entry"/>
+        <updated>2026-12-15T15:00:00.000Z</updated>
+        <author>
+            <name>エヌ・ティ・ティ・コミュニケーションズ株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[エンジニアがマーケティング領域に深く入り込んで気づいた、本当の課題]]></title>
+        <id>https://tech.speee.jp/entry/engineer-in-marketing-field</id>
+        <link href="https://tech.speee.jp/entry/engineer-in-marketing-field"/>
+        <updated>2026-12-15T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社Speee</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[デザインシステムをそのまま実装で使う、Panda CSSの生かし方]]></title>
+        <id>https://blog.nnn.dev/entry/2026/12/16/110000</id>
+        <link href="https://blog.nnn.dev/entry/2026/12/16/110000"/>
+        <updated>2026-12-15T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社ドワンゴ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIでも間違える？？SELECTとUPDATEの実行計画の違い]]></title>
+        <id>https://tech.iimon.co.jp/entry/2026/12/16</id>
+        <link href="https://tech.iimon.co.jp/entry/2026/12/16"/>
+        <updated>2026-12-15T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社ｉｉｍｏｎ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GitHub Actions workflow lockfile を全リポジトリへ一括導入し、Require lockfile ポリシーの適用を進めて見えたこと]]></title>
+        <id>https://tech.andpad.co.jp/entry/2026/12/16/100000</id>
+        <link href="https://tech.andpad.co.jp/entry/2026/12/16/100000"/>
+        <updated>2026-12-15T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社アンドパッド</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Amazon Bedrock AgentCoreを活用したAI駆動ビジネス営業]]></title>
+        <id>https://engineers.ntt-west.co.jp/entry/2026/12/16/093000</id>
+        <link href="https://engineers.ntt-west.co.jp/entry/2026/12/16/093000"/>
+        <updated>2026-12-15T15:00:00.000Z</updated>
+        <author>
+            <name>NTT西日本株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[阿頼耶識MCPで君のAIに「存在しない記憶」を叩き込め！]]></title>
+        <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261216</id>
+        <link href="https://tech-blog.tabelog.com/entry/advent-calendar-20261216"/>
+        <updated>2026-12-15T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社カカクコム</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[答えより、問いを作る。AI に解を求めるほど、要件が膨らんでいくと気がついた話]]></title>
+        <id>https://tech.speee.jp/entry/rethink-the-question</id>
+        <link href="https://tech.speee.jp/entry/rethink-the-question"/>
+        <updated>2026-12-14T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社Speee</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI時代のコードレビューで大切にしたいこと]]></title>
+        <id>https://tech.iimon.co.jp/entry/2026/12/15</id>
+        <link href="https://tech.iimon.co.jp/entry/2026/12/15"/>
+        <updated>2026-12-14T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社ｉｉｍｏｎ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Distrolessは侵入後の攻撃をどこまで防げるか ― AWS Fargateでの検証]]></title>
+        <id>https://engineers.ntt-west.co.jp/entry/2026/12/15/093000</id>
+        <link href="https://engineers.ntt-west.co.jp/entry/2026/12/15/093000"/>
+        <updated>2026-12-14T15:00:00.000Z</updated>
+        <author>
+            <name>NTT西日本株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[「チームを守る」つもりが、成長の蓋をしていた 〜EM1年目で気づいた、チームをスケールさせるということ〜]]></title>
+        <id>https://developers.freee.co.jp/entry/from-protecting-to-stretching-team</id>
+        <link href="https://developers.freee.co.jp/entry/from-protecting-to-stretching-team"/>
+        <updated>2026-12-13T15:00:00.000Z</updated>
+        <author>
+            <name>freee株式会社</name>
+        </author>
+    </entry>
+</feed>

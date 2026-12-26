@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://github.com/otariidae/hatena-blog-dev-trending-feed</id>
+    <title>はてなブログ企業技術ブログTrending</title>
+    <updated>2026-12-26T10:44:57.477Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://github.com/otariidae/hatena-blog-dev-trending-feed"/>
+    <subtitle>はてなブログの企業技術ブログ（https://hatena.blog/dev）のTrendingの非公式フィード</subtitle>
+    <entry>
+        <title type="html"><![CDATA[AI 駆動開発の時代に、アジャイルソフトウェア開発宣言を読み直す🎄── サンタさん、そのおもちゃ本当に欲しかったものですか？]]></title>
+        <id>https://developers.gnavi.co.jp/entry/agile-manifesto-ai-driven-development/</id>
+        <link href="https://developers.gnavi.co.jp/entry/agile-manifesto-ai-driven-development/"/>
+        <updated>2026-12-24T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社ぐるなび</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIで速くなるほど、一人ひとりが「なぜやるのか」を自分の言葉で語れる組織かが問われる]]></title>
+        <id>https://tech.speee.jp/entry/explain-why-in-own-words</id>
+        <link href="https://tech.speee.jp/entry/explain-why-in-own-words"/>
+        <updated>2026-12-24T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社Speee</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[BFFに頼らずセキュアにAccess Tokenを管理したい]]></title>
+        <id>https://xmart-techblog.hatenablog.com/entry/2026/12/25/110138</id>
+        <link href="https://xmart-techblog.hatenablog.com/entry/2026/12/25/110138"/>
+        <updated>2026-12-24T15:00:00.000Z</updated>
+        <author>
+            <name>クロスマート株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[1エンジニアで1事業を回すためAI時代にやったこと・やめたこと]]></title>
+        <id>https://blog.smartbank.co.jp/entry/2026/12/25/one-engineer-one-business</id>
+        <link href="https://blog.smartbank.co.jp/entry/2026/12/25/one-engineer-one-business"/>
+        <updated>2026-12-24T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社スマートバンク</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Microsoft Copilotで質の高いPower Pointスライドを作成するには]]></title>
+        <id>https://engineers.ntt-west.co.jp/entry/2026/12/25/093000</id>
+        <link href="https://engineers.ntt-west.co.jp/entry/2026/12/25/093000"/>
+        <updated>2026-12-24T15:00:00.000Z</updated>
+        <author>
+            <name>NTT西日本株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI エージェントにも使われる前提で運用 CLI を設計する]]></title>
+        <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents</id>
+        <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents"/>
+        <updated>2026-12-24T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社カミナシ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Leanで「自分がQuineであること」を証明するQuineを書く]]></title>
+        <id>https://www.m3tech.blog/entry/lean-quine</id>
+        <link href="https://www.m3tech.blog/entry/lean-quine"/>
+        <updated>2026-12-24T15:00:00.000Z</updated>
+        <author>
+            <name>エムスリー株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話]]></title>
+        <id>https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802</id>
+        <link href="https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802"/>
+        <updated>2026-12-24T15:00:00.000Z</updated>
+        <author>
+            <name>ホワイトヘルスケア株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[あなたの秘密鍵の素数、本当に素数ですか？ 〜リーマン予想でRSA鍵を検査してみた〜]]></title>
+        <id>https://www.m3tech.blog/entry/2026/12/24/183921</id>
+        <link href="https://www.m3tech.blog/entry/2026/12/24/183921"/>
+        <updated>2026-12-24T15:00:00.000Z</updated>
+        <author>
+            <name>エムスリー株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの]]></title>
+        <id>https://tech.speee.jp/entry/keep-understanding-and-judgment</id>
+        <link href="https://tech.speee.jp/entry/keep-understanding-and-judgment"/>
+        <updated>2026-12-23T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社Speee</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[教えて先輩！ ラムダノート鹿野さん、高尾さんインタビュー —— テックブログの編集パートナーとして、ラムダノートさんに加わっていただきました！]]></title>
+        <id>https://tech.smarthr.jp/entry/2026/12/24/110932</id>
+        <link href="https://tech.smarthr.jp/entry/2026/12/24/110932"/>
+        <updated>2026-12-23T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社SmartHR</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜]]></title>
+        <id>https://tech.iimon.co.jp/entry/2026/12/24</id>
+        <link href="https://tech.iimon.co.jp/entry/2026/12/24"/>
+        <updated>2026-12-23T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社ｉｉｍｏｎ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ソースコードとログまで調べる問い合わせ調査エージェントを3ヶ月運用してみた]]></title>
+        <id>https://tech.kickflow.co.jp/entry/2026/12/24/100000</id>
+        <link href="https://tech.kickflow.co.jp/entry/2026/12/24/100000"/>
+        <updated>2026-12-23T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社kickflow</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[負荷試験って何やればいいの？]]></title>
+        <id>https://developers.freee.co.jp/entry/what-to-do-for-load-testing</id>
+        <link href="https://developers.freee.co.jp/entry/what-to-do-for-load-testing"/>
+        <updated>2026-12-23T15:00:00.000Z</updated>
+        <author>
+            <name>freee株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[コードを書くAIから、正しさを検証できるAIへ ― レガシーシステム刷新におけるハーネスエンジニアリングの実践]]></title>
+        <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261224</id>
+        <link href="https://tech-blog.tabelog.com/entry/advent-calendar-20261224"/>
+        <updated>2026-12-23T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社カカクコム</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ]]></title>
+        <id>https://tech-blog.optim.co.jp/entry/2026/12/23/100000</id>
+        <link href="https://tech-blog.optim.co.jp/entry/2026/12/23/100000"/>
+        <updated>2026-12-22T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社OPTiM</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証]]></title>
+        <id>https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</id>
+        <link href="https://engineers.ntt-west.co.jp/entry/2026/12/23/093000"/>
+        <updated>2026-12-22T15:00:00.000Z</updated>
+        <author>
+            <name>NTT西日本株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[コードを読まずにリプレイスした EC サイトが、エラーを出さずに稼働できた理由を分析してみた]]></title>
+        <id>https://tech.every.tv/entry/2026/12/22/201913</id>
+        <link href="https://tech.every.tv/entry/2026/12/22/201913"/>
+        <updated>2026-12-22T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社エブリー</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[インフラエンジニアのためのCloudflare入門]]></title>
+        <id>https://blogs.networld.co.jp/entry/2026/12/22/162514</id>
+        <link href="https://blogs.networld.co.jp/entry/2026/12/22/162514"/>
+        <updated>2026-12-22T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社ネットワールド</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GoとRedisで作るリアルタイム差分配信基盤]]></title>
+        <id>https://techblog.enechain.com/entry/realtime-delivery-server-design</id>
+        <link href="https://techblog.enechain.com/entry/realtime-delivery-server-design"/>
+        <updated>2026-12-18T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社enechain</name>
+        </author>
+    </entry>
+</feed>

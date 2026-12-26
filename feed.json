@@ -1,0 +1,201 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "はてなブログ企業技術ブログTrending",
+    "home_page_url": "https://github.com/otariidae/hatena-blog-dev-trending-feed",
+    "description": "はてなブログの企業技術ブログ（https://hatena.blog/dev）のTrendingの非公式フィード",
+    "items": [
+        {
+            "id": "https://developers.gnavi.co.jp/entry/agile-manifesto-ai-driven-development/",
+            "url": "https://developers.gnavi.co.jp/entry/agile-manifesto-ai-driven-development/",
+            "title": "AI 駆動開発の時代に、アジャイルソフトウェア開発宣言を読み直す🎄── サンタさん、そのおもちゃ本当に欲しかったものですか？",
+            "image": "https://cdn.image.st-hatena.com/image/scale/c241ef3fe377b2e41e6e0fb8b6eb8531fa33f18d/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fg%2Fgnavi_developers%2F20261224%2F20261224152725.png",
+            "date_modified": "2026-12-24T15:00:00.000Z",
+            "author": {
+                "name": "株式会社ぐるなび"
+            }
+        },
+        {
+            "id": "https://tech.speee.jp/entry/explain-why-in-own-words",
+            "url": "https://tech.speee.jp/entry/explain-why-in-own-words",
+            "title": "AIで速くなるほど、一人ひとりが「なぜやるのか」を自分の言葉で語れる組織かが問われる",
+            "date_modified": "2026-12-24T15:00:00.000Z",
+            "author": {
+                "name": "株式会社Speee"
+            }
+        },
+        {
+            "id": "https://xmart-techblog.hatenablog.com/entry/2026/12/25/110138",
+            "url": "https://xmart-techblog.hatenablog.com/entry/2026/12/25/110138",
+            "title": "BFFに頼らずセキュアにAccess Tokenを管理したい",
+            "date_modified": "2026-12-24T15:00:00.000Z",
+            "author": {
+                "name": "クロスマート株式会社"
+            }
+        },
+        {
+            "id": "https://blog.smartbank.co.jp/entry/2026/12/25/one-engineer-one-business",
+            "url": "https://blog.smartbank.co.jp/entry/2026/12/25/one-engineer-one-business",
+            "title": "1エンジニアで1事業を回すためAI時代にやったこと・やめたこと",
+            "image": "https://cdn.image.st-hatena.com/image/scale/89d71e3d50f694062c3cf215caf07c2c16e32e17/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fo%2Fohbarye%2F20261224%2F20261224215929.png",
+            "date_modified": "2026-12-24T15:00:00.000Z",
+            "author": {
+                "name": "株式会社スマートバンク"
+            }
+        },
+        {
+            "id": "https://engineers.ntt-west.co.jp/entry/2026/12/25/093000",
+            "url": "https://engineers.ntt-west.co.jp/entry/2026/12/25/093000",
+            "title": "Microsoft Copilotで質の高いPower Pointスライドを作成するには",
+            "image": "https://cdn.image.st-hatena.com/image/scale/6c100638aaa2b722bfd25c80f4793eb43072cf19/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsatoshi_aoki%2F20261206%2F20261206115748.png",
+            "date_modified": "2026-12-24T15:00:00.000Z",
+            "author": {
+                "name": "NTT西日本株式会社"
+            }
+        },
+        {
+            "id": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents",
+            "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/25/cli-design-for-ai-agents",
+            "title": "AI エージェントにも使われる前提で運用 CLI を設計する",
+            "image": "https://cdn.image.st-hatena.com/image/scale/290029b2021899ad5e23324b5cd244d639130ea2/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkaminashi-developer%2F20261224%2F20261224143714.png",
+            "date_modified": "2026-12-24T15:00:00.000Z",
+            "author": {
+                "name": "株式会社カミナシ"
+            }
+        },
+        {
+            "id": "https://www.m3tech.blog/entry/lean-quine",
+            "url": "https://www.m3tech.blog/entry/lean-quine",
+            "title": "Leanで「自分がQuineであること」を証明するQuineを書く",
+            "date_modified": "2026-12-24T15:00:00.000Z",
+            "author": {
+                "name": "エムスリー株式会社"
+            }
+        },
+        {
+            "id": "https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802",
+            "url": "https://techblog.whitehealthcare.co.jp/entry/2026/12/24/234802",
+            "title": "Claude Code のハーネスは、作り込んでも固執しない：自作から公式の Projects に寄せた話",
+            "image": "https://cdn.image.st-hatena.com/image/scale/6a666d97adea0cf21bf3f013f387b67e49687a6f/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fi%2Fishida_whc%2F20261224%2F20261224213201.png",
+            "date_modified": "2026-12-24T15:00:00.000Z",
+            "author": {
+                "name": "ホワイトヘルスケア株式会社"
+            }
+        },
+        {
+            "id": "https://www.m3tech.blog/entry/2026/12/24/183921",
+            "url": "https://www.m3tech.blog/entry/2026/12/24/183921",
+            "title": "あなたの秘密鍵の素数、本当に素数ですか？ 〜リーマン予想でRSA鍵を検査してみた〜",
+            "date_modified": "2026-12-24T15:00:00.000Z",
+            "author": {
+                "name": "エムスリー株式会社"
+            }
+        },
+        {
+            "id": "https://tech.speee.jp/entry/keep-understanding-and-judgment",
+            "url": "https://tech.speee.jp/entry/keep-understanding-and-judgment",
+            "title": "新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの",
+            "date_modified": "2026-12-23T15:00:00.000Z",
+            "author": {
+                "name": "株式会社Speee"
+            }
+        },
+        {
+            "id": "https://tech.smarthr.jp/entry/2026/12/24/110932",
+            "url": "https://tech.smarthr.jp/entry/2026/12/24/110932",
+            "title": "教えて先輩！ ラムダノート鹿野さん、高尾さんインタビュー —— テックブログの編集パートナーとして、ラムダノートさんに加わっていただきました！",
+            "image": "https://cdn.image.st-hatena.com/image/scale/6f21b48786af952f3c71cdb374c34e01ac142394/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsmarthr%2F20261224%2F20261224110934.png",
+            "date_modified": "2026-12-23T15:00:00.000Z",
+            "author": {
+                "name": "株式会社SmartHR"
+            }
+        },
+        {
+            "id": "https://tech.iimon.co.jp/entry/2026/12/24",
+            "url": "https://tech.iimon.co.jp/entry/2026/12/24",
+            "title": "約3年ぶりに職場復帰したら、AIがコードを書いていた〜AI時代のエンジニアの価値とは〜",
+            "image": "https://cdn.image.st-hatena.com/image/scale/ec4c890d6df76d35464fd14170c2df5ffb341240/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fm%2Fmarumaruo0501%2F20261221%2F20261221175010.png",
+            "date_modified": "2026-12-23T15:00:00.000Z",
+            "author": {
+                "name": "株式会社ｉｉｍｏｎ"
+            }
+        },
+        {
+            "id": "https://tech.kickflow.co.jp/entry/2026/12/24/100000",
+            "url": "https://tech.kickflow.co.jp/entry/2026/12/24/100000",
+            "title": "ソースコードとログまで調べる問い合わせ調査エージェントを3ヶ月運用してみた",
+            "image": "https://cdn.image.st-hatena.com/image/scale/11539f4f7373a66afea6c903839d0f01914106bf/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkickflow%2F20261223%2F20261223105356.png",
+            "date_modified": "2026-12-23T15:00:00.000Z",
+            "author": {
+                "name": "株式会社kickflow"
+            }
+        },
+        {
+            "id": "https://developers.freee.co.jp/entry/what-to-do-for-load-testing",
+            "url": "https://developers.freee.co.jp/entry/what-to-do-for-load-testing",
+            "title": "負荷試験って何やればいいの？",
+            "image": "https://cdn.image.st-hatena.com/image/scale/b67c486cc0aa4968a46f1d951036e02e596cdf67/height=144;version=1;width=224/https%3A%2F%2Fcdn.user.blog.st-hatena.com%2Fdefault_entry_og_image%2F4298643%2F1645418964512170",
+            "date_modified": "2026-12-23T15:00:00.000Z",
+            "author": {
+                "name": "freee株式会社"
+            }
+        },
+        {
+            "id": "https://tech-blog.tabelog.com/entry/advent-calendar-20261224",
+            "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261224",
+            "title": "コードを書くAIから、正しさを検証できるAIへ ― レガシーシステム刷新におけるハーネスエンジニアリングの実践",
+            "image": "https://cdn.image.st-hatena.com/image/scale/9b58d50b18cf07cb340fd5ba4009c623fb4faca6/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftabelog_tech_blog%2F20261223%2F20261223140515.jpg",
+            "date_modified": "2026-12-23T15:00:00.000Z",
+            "author": {
+                "name": "株式会社カカクコム"
+            }
+        },
+        {
+            "id": "https://tech-blog.optim.co.jp/entry/2026/12/23/100000",
+            "url": "https://tech-blog.optim.co.jp/entry/2026/12/23/100000",
+            "title": "Playwright の E2E テストの整備を通して気づいた、ハーネスエンジニアリングの大切さ",
+            "date_modified": "2026-12-22T15:00:00.000Z",
+            "author": {
+                "name": "株式会社OPTiM"
+            }
+        },
+        {
+            "id": "https://engineers.ntt-west.co.jp/entry/2026/12/23/093000",
+            "url": "https://engineers.ntt-west.co.jp/entry/2026/12/23/093000",
+            "title": "セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証",
+            "image": "https://cdn.image.st-hatena.com/image/scale/bf1c2a42103abc53f73488c42726f81282f07e00/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftakumi142857%2F20261129%2F20261129150649.png",
+            "date_modified": "2026-12-22T15:00:00.000Z",
+            "author": {
+                "name": "NTT西日本株式会社"
+            }
+        },
+        {
+            "id": "https://tech.every.tv/entry/2026/12/22/201913",
+            "url": "https://tech.every.tv/entry/2026/12/22/201913",
+            "title": "コードを読まずにリプレイスした EC サイトが、エラーを出さずに稼働できた理由を分析してみた",
+            "image": "https://cdn.image.st-hatena.com/image/scale/b8508c3c19c47192e03703e80268a00901d53417/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftako853%2F20261222%2F20261222194031.png",
+            "date_modified": "2026-12-22T15:00:00.000Z",
+            "author": {
+                "name": "株式会社エブリー"
+            }
+        },
+        {
+            "id": "https://blogs.networld.co.jp/entry/2026/12/22/162514",
+            "url": "https://blogs.networld.co.jp/entry/2026/12/22/162514",
+            "title": "インフラエンジニアのためのCloudflare入門",
+            "image": "https://cdn.image.st-hatena.com/image/scale/37acbbb4765c12476b05e9bde4f540475c2d5c0b/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fn%2Fnetworld-blog%2F20261222%2F20261222162557.png",
+            "date_modified": "2026-12-22T15:00:00.000Z",
+            "author": {
+                "name": "株式会社ネットワールド"
+            }
+        },
+        {
+            "id": "https://techblog.enechain.com/entry/realtime-delivery-server-design",
+            "url": "https://techblog.enechain.com/entry/realtime-delivery-server-design",
+            "title": "GoとRedisで作るリアルタイム差分配信基盤",
+            "date_modified": "2026-12-18T15:00:00.000Z",
+            "author": {
+                "name": "株式会社enechain"
+            }
+        }
+    ]
+}

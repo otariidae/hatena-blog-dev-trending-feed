@@ -1,0 +1,203 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "はてなブログ企業技術ブログTrending",
+    "home_page_url": "https://github.com/otariidae/hatena-blog-dev-trending-feed",
+    "description": "はてなブログの企業技術ブログ（https://hatena.blog/dev）のTrendingの非公式フィード",
+    "items": [
+        {
+            "id": "https://developer.hatenastaff.com/entry/2026/12/31/235500",
+            "url": "https://developer.hatenastaff.com/entry/2026/12/31/235500",
+            "title": "2026年のはてなスタッフのアウトプットまとめ",
+            "date_modified": "2026-12-31T15:00:00.000Z",
+            "author": {
+                "name": "株式会社はてな"
+            }
+        },
+        {
+            "id": "https://blog.serverworks.co.jp/ops-agent-insident-investigation",
+            "url": "https://blog.serverworks.co.jp/ops-agent-insident-investigation",
+            "title": "AWS Ops Agentで本番インシデントの自律調査をやってみた",
+            "image": "https://cdn.image.st-hatena.com/image/scale/f679878049856ae2a90985dc7b78c5bce7ec6c74/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fswx-hiroya-endo%2F20261229%2F20261229161219.png",
+            "date_modified": "2026-12-29T15:00:00.000Z",
+            "author": {
+                "name": "株式会社サーバーワークス"
+            }
+        },
+        {
+            "id": "https://product.st.inc/entry/2026/12/29/124004",
+            "url": "https://product.st.inc/entry/2026/12/29/124004",
+            "title": "AI Coding agent は Ruby 処理系を作れるのか？（2026）",
+            "image": "https://cdn.image.st-hatena.com/image/scale/8ab86dcaf53761a1b6a3830491fef393850ea7b7/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fstores-tech%2F20261229%2F20261229124010.png",
+            "date_modified": "2026-12-28T15:00:00.000Z",
+            "author": {
+                "name": "STORES 株式会社"
+            }
+        },
+        {
+            "id": "https://product.st.inc/entry/2026/12/29/114618",
+            "url": "https://product.st.inc/entry/2026/12/29/114618",
+            "title": "Ruby の Ractor がすごくよくなったご報告（2026）",
+            "date_modified": "2026-12-28T15:00:00.000Z",
+            "author": {
+                "name": "STORES 株式会社"
+            }
+        },
+        {
+            "id": "https://blog.serverworks.co.jp/ec2-windows-2016-to-2025-inplace-upgrade",
+            "url": "https://blog.serverworks.co.jp/ec2-windows-2016-to-2025-inplace-upgrade",
+            "title": "IP もインスタンスも変えずに Windows Server 2016 の EC2 を 2025 へアップグレードしてみる",
+            "image": "https://cdn.image.st-hatena.com/image/scale/6bbf9c328e0000ef7da201ebb8bf4a81399a9186/height=144;version=1;width=224/https%3A%2F%2Fcdn.user.blog.st-hatena.com%2Fdefault_entry_og_image%2F155681015%2F1782273580258620",
+            "date_modified": "2026-12-28T15:00:00.000Z",
+            "author": {
+                "name": "株式会社サーバーワークス"
+            }
+        },
+        {
+            "id": "https://product.st.inc/entry/aka-vulnerability-ai-agent",
+            "url": "https://product.st.inc/entry/aka-vulnerability-ai-agent",
+            "title": "脆弱性診断AIエージェント「aka」を内製して分かったこと",
+            "image": "https://cdn.image.st-hatena.com/image/scale/2fed4f42a9c0350ebae125162c682328c16a76b5/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fstores-tech%2F20261228%2F20261228175346.png",
+            "date_modified": "2026-12-28T15:00:00.000Z",
+            "author": {
+                "name": "STORES 株式会社"
+            }
+        },
+        {
+            "id": "https://blog.serverworks.co.jp/gitlab-lfs-s3-clone-load",
+            "url": "https://blog.serverworks.co.jp/gitlab-lfs-s3-clone-load",
+            "title": "大容量バイナリを Git LFS で Amazon S3 に退避すると、GitLab サーバーの負荷はどう変わるか",
+            "image": "https://cdn.image.st-hatena.com/image/scale/ebe269c912939d66932f4b87b23c5a8a712d1e58/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fswx-satoshi-kaneyasu%2F20261227%2F20261227234144.png",
+            "date_modified": "2026-12-28T15:00:00.000Z",
+            "author": {
+                "name": "株式会社サーバーワークス"
+            }
+        },
+        {
+            "id": "https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja",
+            "url": "https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja",
+            "title": "Fujitsu Kozuchi PHOTONの真価と拡張性: Coding性能と既存VLMのPHOTON化",
+            "image": "https://cdn.image.st-hatena.com/image/scale/7286d6af06c0a83fae961f09048c63410f8b8e96/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ff%2Ffltech%2F20261228%2F20261228110331.png",
+            "date_modified": "2026-12-27T15:00:00.000Z",
+            "author": {
+                "name": "富士通株式会社"
+            }
+        },
+        {
+            "id": "https://tech.layerx.co.jp/entry/2026/12/28/110019",
+            "url": "https://tech.layerx.co.jp/entry/2026/12/28/110019",
+            "title": "LayerX のコーポレートデータ基盤の 2026 年を振り返る",
+            "image": "https://cdn.image.st-hatena.com/image/scale/5260d0da3091591b8b0221cf741990d1f97418e8/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fa%2Fao-show%2F20261225%2F20261225162947.png",
+            "date_modified": "2026-12-27T15:00:00.000Z",
+            "author": {
+                "name": "株式会社LayerX"
+            }
+        },
+        {
+            "id": "https://blog.bbsakura.net/posts/2026/12/26/000941",
+            "url": "https://blog.bbsakura.net/posts/2026/12/26/000941",
+            "title": "高レイテンシ下でLinux間のTCPスループットを向上させるには？",
+            "image": "https://cdn.image.st-hatena.com/image/scale/1b7cbfbd2c54e61544d7a8e10a9f03f7cac7469d/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fb%2Fbbsakuranet%2F20261226%2F20261226000942.png",
+            "date_modified": "2026-12-25T15:00:00.000Z",
+            "author": {
+                "name": "BBSakura Networks株式会社"
+            }
+        },
+        {
+            "id": "https://creators-note.chatwork.com/entry/2027-kubell-tech-strategy",
+            "url": "https://creators-note.chatwork.com/entry/2027-kubell-tech-strategy",
+            "title": "2027年 kubellの技術戦略：ソフトウェアではなくSoftware Factoryを作る",
+            "date_modified": "2026-12-24T15:00:00.000Z",
+            "author": {
+                "name": "Chatwork株式会社"
+            }
+        },
+        {
+            "id": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day25",
+            "url": "https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day25",
+            "title": "テストが上手な開発組織をつくるQAエンジニアへ",
+            "image": "https://cdn.image.st-hatena.com/image/scale/ddd6ecb502e06e55b2a9a61e709a953f9454ed99/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fy%2Fyumotsuyo_freee%2F20261208%2F20261208091630.png",
+            "date_modified": "2026-12-24T15:00:00.000Z",
+            "author": {
+                "name": "freee株式会社"
+            }
+        },
+        {
+            "id": "https://tech.speee.jp/entry/keep-understanding-and-judgment",
+            "url": "https://tech.speee.jp/entry/keep-understanding-and-judgment",
+            "title": "新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの",
+            "date_modified": "2026-12-23T15:00:00.000Z",
+            "author": {
+                "name": "株式会社Speee"
+            }
+        },
+        {
+            "id": "https://engineers.ntt-west.co.jp/entry/2026/12/23/093000",
+            "url": "https://engineers.ntt-west.co.jp/entry/2026/12/23/093000",
+            "title": "セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証",
+            "image": "https://cdn.image.st-hatena.com/image/scale/bf1c2a42103abc53f73488c42726f81282f07e00/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftakumi142857%2F20261129%2F20261129150649.png",
+            "date_modified": "2026-12-22T15:00:00.000Z",
+            "author": {
+                "name": "NTT西日本株式会社"
+            }
+        },
+        {
+            "id": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/22/saml2-identifier",
+            "url": "https://kaminashi-developer.hatenablog.jp/entry/2026/12/22/saml2-identifier",
+            "title": "SAML でユーザー識別子にメールアドレスが広く用いられる理由を察した",
+            "image": "https://cdn.image.st-hatena.com/image/scale/8b5818bf51c61d6c989ae309f78b308562c78559/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkaminashi-developer%2F20261222%2F20261222095911.png",
+            "date_modified": "2026-12-21T15:00:00.000Z",
+            "author": {
+                "name": "株式会社カミナシ"
+            }
+        },
+        {
+            "id": "https://devblog.lac.co.jp/entry/20261218",
+            "url": "https://devblog.lac.co.jp/entry/20261218",
+            "title": "AIワームが工場を爆発させる",
+            "image": "https://cdn.image.st-hatena.com/image/scale/342814320f2719db1be4c7142c37b420b723f547/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fl%2Flac_devblog%2F20261218%2F20261218080524.png",
+            "date_modified": "2026-12-17T15:00:00.000Z",
+            "author": {
+                "name": "株式会社ラック"
+            }
+        },
+        {
+            "id": "https://tech.andpad.co.jp/entry/2026/12/16/100000",
+            "url": "https://tech.andpad.co.jp/entry/2026/12/16/100000",
+            "title": "GitHub Actions workflow lockfile を全リポジトリへ一括導入し、Require lockfile ポリシーの適用を進めて見えたこと",
+            "image": "https://cdn.image.st-hatena.com/image/scale/4fc365ce94dbdcb0e012e84eddf84bc79ef6281e/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsezemi%2F20261215%2F20261215150625.jpg",
+            "date_modified": "2026-12-15T15:00:00.000Z",
+            "author": {
+                "name": "株式会社アンドパッド"
+            }
+        },
+        {
+            "id": "https://tech-blog.tabelog.com/entry/advent-calendar-20261215",
+            "url": "https://tech-blog.tabelog.com/entry/advent-calendar-20261215",
+            "title": "テストはどこまで書けば十分か？分岐カバレッジ × ミューテーションテストで定義した「条件付き100%」という完了基準",
+            "image": "https://cdn.image.st-hatena.com/image/scale/d118060b41257ac57b5ed602d101125f0f8ae100/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftabelog_tech_blog%2F20261211%2F20261211104529.jpg",
+            "date_modified": "2026-12-14T15:00:00.000Z",
+            "author": {
+                "name": "株式会社カカクコム"
+            }
+        },
+        {
+            "id": "https://www.m3tech.blog/entry/3way-merge-on-save",
+            "url": "https://www.m3tech.blog/entry/3way-merge-on-save",
+            "title": "Webの設定画面は3-wayマージで保存しよう",
+            "date_modified": "2026-12-09T15:00:00.000Z",
+            "author": {
+                "name": "エムスリー株式会社"
+            }
+        },
+        {
+            "id": "https://tech.timee.co.jp/entry/2026/12/04/090000",
+            "url": "https://tech.timee.co.jp/entry/2026/12/04/090000",
+            "title": "AI でソフトウェアを作りやすくなった今、社内ホスティング基盤に Kubernetes を選んだ理由",
+            "image": "https://cdn.image.st-hatena.com/image/scale/99ab1eb0cef9ef40681bcc06d90a907948048ca8/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftimee_dev%2F20261203%2F20261203095141.png",
+            "date_modified": "2026-12-03T15:00:00.000Z",
+            "author": {
+                "name": "株式会社タイミー"
+            }
+        }
+    ]
+}

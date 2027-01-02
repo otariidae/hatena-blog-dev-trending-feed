@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+    <channel>
+        <title>はてなブログ企業技術ブログTrending</title>
+        <link>https://github.com/otariidae/hatena-blog-dev-trending-feed</link>
+        <description>はてなブログの企業技術ブログ（https://hatena.blog/dev）のTrendingの非公式フィード</description>
+        <lastBuildDate>Sat, 02 Jan 2027 10:59:06 GMT</lastBuildDate>
+        <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
+        <generator>https://github.com/jpmonette/feed</generator>
+        <language>ja</language>
+        <item>
+            <title><![CDATA[2026年のはてなスタッフのアウトプットまとめ]]></title>
+            <link>https://developer.hatenastaff.com/entry/2026/12/31/235500</link>
+            <guid>https://developer.hatenastaff.com/entry/2026/12/31/235500</guid>
+            <pubDate>Thu, 31 Dec 2026 15:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[AWS Ops Agentで本番インシデントの自律調査をやってみた]]></title>
+            <link>https://blog.serverworks.co.jp/ops-agent-insident-investigation</link>
+            <guid>https://blog.serverworks.co.jp/ops-agent-insident-investigation</guid>
+            <pubDate>Tue, 29 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/f679878049856ae2a90985dc7b78c5bce7ec6c74/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fswx-hiroya-endo%2F20261229%2F20261229161219.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[AI Coding agent は Ruby 処理系を作れるのか？（2026）]]></title>
+            <link>https://product.st.inc/entry/2026/12/29/124004</link>
+            <guid>https://product.st.inc/entry/2026/12/29/124004</guid>
+            <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/8ab86dcaf53761a1b6a3830491fef393850ea7b7/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fstores-tech%2F20261229%2F20261229124010.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Ruby の Ractor がすごくよくなったご報告（2026）]]></title>
+            <link>https://product.st.inc/entry/2026/12/29/114618</link>
+            <guid>https://product.st.inc/entry/2026/12/29/114618</guid>
+            <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[IP もインスタンスも変えずに Windows Server 2016 の EC2 を 2025 へアップグレードしてみる]]></title>
+            <link>https://blog.serverworks.co.jp/ec2-windows-2016-to-2025-inplace-upgrade</link>
+            <guid>https://blog.serverworks.co.jp/ec2-windows-2016-to-2025-inplace-upgrade</guid>
+            <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/6bbf9c328e0000ef7da201ebb8bf4a81399a9186/height=144;version=1;width=224/https%3A%2F%2Fcdn.user.blog.st-hatena.com%2Fdefault_entry_og_image%2F155681015%2F1782273580258620" length="0" type="image/com%2Fdefault_entry_og_image%2F155681015%2F1782273580258620"/>
+        </item>
+        <item>
+            <title><![CDATA[脆弱性診断AIエージェント「aka」を内製して分かったこと]]></title>
+            <link>https://product.st.inc/entry/aka-vulnerability-ai-agent</link>
+            <guid>https://product.st.inc/entry/aka-vulnerability-ai-agent</guid>
+            <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/2fed4f42a9c0350ebae125162c682328c16a76b5/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fstores-tech%2F20261228%2F20261228175346.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[大容量バイナリを Git LFS で Amazon S3 に退避すると、GitLab サーバーの負荷はどう変わるか]]></title>
+            <link>https://blog.serverworks.co.jp/gitlab-lfs-s3-clone-load</link>
+            <guid>https://blog.serverworks.co.jp/gitlab-lfs-s3-clone-load</guid>
+            <pubDate>Mon, 28 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/ebe269c912939d66932f4b87b23c5a8a712d1e58/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fswx-satoshi-kaneyasu%2F20261227%2F20261227234144.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[Fujitsu Kozuchi PHOTONの真価と拡張性: Coding性能と既存VLMのPHOTON化]]></title>
+            <link>https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja</link>
+            <guid>https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja</guid>
+            <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/7286d6af06c0a83fae961f09048c63410f8b8e96/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ff%2Ffltech%2F20261228%2F20261228110331.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[LayerX のコーポレートデータ基盤の 2026 年を振り返る]]></title>
+            <link>https://tech.layerx.co.jp/entry/2026/12/28/110019</link>
+            <guid>https://tech.layerx.co.jp/entry/2026/12/28/110019</guid>
+            <pubDate>Sun, 27 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/5260d0da3091591b8b0221cf741990d1f97418e8/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fa%2Fao-show%2F20261225%2F20261225162947.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[高レイテンシ下でLinux間のTCPスループットを向上させるには？]]></title>
+            <link>https://blog.bbsakura.net/posts/2026/12/26/000941</link>
+            <guid>https://blog.bbsakura.net/posts/2026/12/26/000941</guid>
+            <pubDate>Fri, 25 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/1b7cbfbd2c54e61544d7a8e10a9f03f7cac7469d/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fb%2Fbbsakuranet%2F20261226%2F20261226000942.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[2027年 kubellの技術戦略：ソフトウェアではなくSoftware Factoryを作る]]></title>
+            <link>https://creators-note.chatwork.com/entry/2027-kubell-tech-strategy</link>
+            <guid>https://creators-note.chatwork.com/entry/2027-kubell-tech-strategy</guid>
+            <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[テストが上手な開発組織をつくるQAエンジニアへ]]></title>
+            <link>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day25</link>
+            <guid>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day25</guid>
+            <pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/ddd6ecb502e06e55b2a9a61e709a953f9454ed99/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fy%2Fyumotsuyo_freee%2F20261208%2F20261208091630.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの]]></title>
+            <link>https://tech.speee.jp/entry/keep-understanding-and-judgment</link>
+            <guid>https://tech.speee.jp/entry/keep-understanding-and-judgment</guid>
+            <pubDate>Wed, 23 Dec 2026 15:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証]]></title>
+            <link>https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</link>
+            <guid>https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</guid>
+            <pubDate>Tue, 22 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/bf1c2a42103abc53f73488c42726f81282f07e00/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftakumi142857%2F20261129%2F20261129150649.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[SAML でユーザー識別子にメールアドレスが広く用いられる理由を察した]]></title>
+            <link>https://kaminashi-developer.hatenablog.jp/entry/2026/12/22/saml2-identifier</link>
+            <guid>https://kaminashi-developer.hatenablog.jp/entry/2026/12/22/saml2-identifier</guid>
+            <pubDate>Mon, 21 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/8b5818bf51c61d6c989ae309f78b308562c78559/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fk%2Fkaminashi-developer%2F20261222%2F20261222095911.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[AIワームが工場を爆発させる]]></title>
+            <link>https://devblog.lac.co.jp/entry/20261218</link>
+            <guid>https://devblog.lac.co.jp/entry/20261218</guid>
+            <pubDate>Thu, 17 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/342814320f2719db1be4c7142c37b420b723f547/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fl%2Flac_devblog%2F20261218%2F20261218080524.png" length="0" type="image/png"/>
+        </item>
+        <item>
+            <title><![CDATA[GitHub Actions workflow lockfile を全リポジトリへ一括導入し、Require lockfile ポリシーの適用を進めて見えたこと]]></title>
+            <link>https://tech.andpad.co.jp/entry/2026/12/16/100000</link>
+            <guid>https://tech.andpad.co.jp/entry/2026/12/16/100000</guid>
+            <pubDate>Tue, 15 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/4fc365ce94dbdcb0e012e84eddf84bc79ef6281e/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Fs%2Fsezemi%2F20261215%2F20261215150625.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[テストはどこまで書けば十分か？分岐カバレッジ × ミューテーションテストで定義した「条件付き100%」という完了基準]]></title>
+            <link>https://tech-blog.tabelog.com/entry/advent-calendar-20261215</link>
+            <guid>https://tech-blog.tabelog.com/entry/advent-calendar-20261215</guid>
+            <pubDate>Mon, 14 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/d118060b41257ac57b5ed602d101125f0f8ae100/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftabelog_tech_blog%2F20261211%2F20261211104529.jpg" length="0" type="image/jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Webの設定画面は3-wayマージで保存しよう]]></title>
+            <link>https://www.m3tech.blog/entry/3way-merge-on-save</link>
+            <guid>https://www.m3tech.blog/entry/3way-merge-on-save</guid>
+            <pubDate>Wed, 09 Dec 2026 15:00:00 GMT</pubDate>
+        </item>
+        <item>
+            <title><![CDATA[AI でソフトウェアを作りやすくなった今、社内ホスティング基盤に Kubernetes を選んだ理由]]></title>
+            <link>https://tech.timee.co.jp/entry/2026/12/04/090000</link>
+            <guid>https://tech.timee.co.jp/entry/2026/12/04/090000</guid>
+            <pubDate>Thu, 03 Dec 2026 15:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.image.st-hatena.com/image/scale/99ab1eb0cef9ef40681bcc06d90a907948048ca8/height=144;version=1;width=224/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftimee_dev%2F20261203%2F20261203095141.png" length="0" type="image/png"/>
+        </item>
+    </channel>
+</rss>

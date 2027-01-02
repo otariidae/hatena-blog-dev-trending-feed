@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://github.com/otariidae/hatena-blog-dev-trending-feed</id>
+    <title>はてなブログ企業技術ブログTrending</title>
+    <updated>2027-01-02T10:59:06.227Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <link rel="alternate" href="https://github.com/otariidae/hatena-blog-dev-trending-feed"/>
+    <subtitle>はてなブログの企業技術ブログ（https://hatena.blog/dev）のTrendingの非公式フィード</subtitle>
+    <entry>
+        <title type="html"><![CDATA[2026年のはてなスタッフのアウトプットまとめ]]></title>
+        <id>https://developer.hatenastaff.com/entry/2026/12/31/235500</id>
+        <link href="https://developer.hatenastaff.com/entry/2026/12/31/235500"/>
+        <updated>2026-12-31T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社はてな</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AWS Ops Agentで本番インシデントの自律調査をやってみた]]></title>
+        <id>https://blog.serverworks.co.jp/ops-agent-insident-investigation</id>
+        <link href="https://blog.serverworks.co.jp/ops-agent-insident-investigation"/>
+        <updated>2026-12-29T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社サーバーワークス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Coding agent は Ruby 処理系を作れるのか？（2026）]]></title>
+        <id>https://product.st.inc/entry/2026/12/29/124004</id>
+        <link href="https://product.st.inc/entry/2026/12/29/124004"/>
+        <updated>2026-12-28T15:00:00.000Z</updated>
+        <author>
+            <name>STORES 株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ruby の Ractor がすごくよくなったご報告（2026）]]></title>
+        <id>https://product.st.inc/entry/2026/12/29/114618</id>
+        <link href="https://product.st.inc/entry/2026/12/29/114618"/>
+        <updated>2026-12-28T15:00:00.000Z</updated>
+        <author>
+            <name>STORES 株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[IP もインスタンスも変えずに Windows Server 2016 の EC2 を 2025 へアップグレードしてみる]]></title>
+        <id>https://blog.serverworks.co.jp/ec2-windows-2016-to-2025-inplace-upgrade</id>
+        <link href="https://blog.serverworks.co.jp/ec2-windows-2016-to-2025-inplace-upgrade"/>
+        <updated>2026-12-28T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社サーバーワークス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[脆弱性診断AIエージェント「aka」を内製して分かったこと]]></title>
+        <id>https://product.st.inc/entry/aka-vulnerability-ai-agent</id>
+        <link href="https://product.st.inc/entry/aka-vulnerability-ai-agent"/>
+        <updated>2026-12-28T15:00:00.000Z</updated>
+        <author>
+            <name>STORES 株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[大容量バイナリを Git LFS で Amazon S3 に退避すると、GitLab サーバーの負荷はどう変わるか]]></title>
+        <id>https://blog.serverworks.co.jp/gitlab-lfs-s3-clone-load</id>
+        <link href="https://blog.serverworks.co.jp/gitlab-lfs-s3-clone-load"/>
+        <updated>2026-12-28T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社サーバーワークス</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fujitsu Kozuchi PHOTONの真価と拡張性: Coding性能と既存VLMのPHOTON化]]></title>
+        <id>https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja</id>
+        <link href="https://blog.fltech.dev/entry//2026/12/28/fujitsu-kozuchi-photon-coding-vlm-photonization-ja"/>
+        <updated>2026-12-27T15:00:00.000Z</updated>
+        <author>
+            <name>富士通株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[LayerX のコーポレートデータ基盤の 2026 年を振り返る]]></title>
+        <id>https://tech.layerx.co.jp/entry/2026/12/28/110019</id>
+        <link href="https://tech.layerx.co.jp/entry/2026/12/28/110019"/>
+        <updated>2026-12-27T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社LayerX</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[高レイテンシ下でLinux間のTCPスループットを向上させるには？]]></title>
+        <id>https://blog.bbsakura.net/posts/2026/12/26/000941</id>
+        <link href="https://blog.bbsakura.net/posts/2026/12/26/000941"/>
+        <updated>2026-12-25T15:00:00.000Z</updated>
+        <author>
+            <name>BBSakura Networks株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[2027年 kubellの技術戦略：ソフトウェアではなくSoftware Factoryを作る]]></title>
+        <id>https://creators-note.chatwork.com/entry/2027-kubell-tech-strategy</id>
+        <link href="https://creators-note.chatwork.com/entry/2027-kubell-tech-strategy"/>
+        <updated>2026-12-24T15:00:00.000Z</updated>
+        <author>
+            <name>Chatwork株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[テストが上手な開発組織をつくるQAエンジニアへ]]></title>
+        <id>https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day25</id>
+        <link href="https://developers.freee.co.jp/entry/freee-qa-advent-calendar2026-day25"/>
+        <updated>2026-12-24T15:00:00.000Z</updated>
+        <author>
+            <name>freee株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[新卒2年目が失敗から学んだ、AI時代にエンジニアとして手放してはいけないもの]]></title>
+        <id>https://tech.speee.jp/entry/keep-understanding-and-judgment</id>
+        <link href="https://tech.speee.jp/entry/keep-understanding-and-judgment"/>
+        <updated>2026-12-23T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社Speee</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[セキュリティグループの制御をすり抜ける通信 ― DNSを介した情報漏えいリスクと対策の検証]]></title>
+        <id>https://engineers.ntt-west.co.jp/entry/2026/12/23/093000</id>
+        <link href="https://engineers.ntt-west.co.jp/entry/2026/12/23/093000"/>
+        <updated>2026-12-22T15:00:00.000Z</updated>
+        <author>
+            <name>NTT西日本株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SAML でユーザー識別子にメールアドレスが広く用いられる理由を察した]]></title>
+        <id>https://kaminashi-developer.hatenablog.jp/entry/2026/12/22/saml2-identifier</id>
+        <link href="https://kaminashi-developer.hatenablog.jp/entry/2026/12/22/saml2-identifier"/>
+        <updated>2026-12-21T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社カミナシ</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AIワームが工場を爆発させる]]></title>
+        <id>https://devblog.lac.co.jp/entry/20261218</id>
+        <link href="https://devblog.lac.co.jp/entry/20261218"/>
+        <updated>2026-12-17T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社ラック</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GitHub Actions workflow lockfile を全リポジトリへ一括導入し、Require lockfile ポリシーの適用を進めて見えたこと]]></title>
+        <id>https://tech.andpad.co.jp/entry/2026/12/16/100000</id>
+        <link href="https://tech.andpad.co.jp/entry/2026/12/16/100000"/>
+        <updated>2026-12-15T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社アンドパッド</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[テストはどこまで書けば十分か？分岐カバレッジ × ミューテーションテストで定義した「条件付き100%」という完了基準]]></title>
+        <id>https://tech-blog.tabelog.com/entry/advent-calendar-20261215</id>
+        <link href="https://tech-blog.tabelog.com/entry/advent-calendar-20261215"/>
+        <updated>2026-12-14T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社カカクコム</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Webの設定画面は3-wayマージで保存しよう]]></title>
+        <id>https://www.m3tech.blog/entry/3way-merge-on-save</id>
+        <link href="https://www.m3tech.blog/entry/3way-merge-on-save"/>
+        <updated>2026-12-09T15:00:00.000Z</updated>
+        <author>
+            <name>エムスリー株式会社</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI でソフトウェアを作りやすくなった今、社内ホスティング基盤に Kubernetes を選んだ理由]]></title>
+        <id>https://tech.timee.co.jp/entry/2026/12/04/090000</id>
+        <link href="https://tech.timee.co.jp/entry/2026/12/04/090000"/>
+        <updated>2026-12-03T15:00:00.000Z</updated>
+        <author>
+            <name>株式会社タイミー</name>
+        </author>
+    </entry>
+</feed>
